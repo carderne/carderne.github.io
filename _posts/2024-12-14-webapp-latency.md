@@ -3,7 +3,7 @@ layout: single
 title: A boring latency investigation
 date: 2024-12-14
 ---
-I built a toy Next.js app as an excuse to play around with some stuff (like [React 19 forms](/react-forsm)). I had a form that would create a new object and then redirect to it. Mostly submit-to-loaded was <200ms, but occasionally it would spike to over one second, which is very much loading spinner territory. It seemed to mostly happen after not using the app for a few minutes. So I decided to investigate a bit.
+I built a toy Next.js app as an excuse to play around with some stuff (like [React 19 forms](/react-forms)). I had a form that would create a new object and then redirect to it. Mostly submit-to-loaded was <200ms, but occasionally it would spike to over one second, which is very much loading spinner territory. It seemed to mostly happen after not using the app for a few minutes. So I decided to investigate a bit.
 
 <small style="color:gray">TLDR: unsurprisingly, the culprit was my mediocre internet slash DNS server. But it made for a fun investigation anyway.</small>
 

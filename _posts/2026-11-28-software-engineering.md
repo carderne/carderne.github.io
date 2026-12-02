@@ -2,7 +2,10 @@
 layout: single
 title: Software is engineering now
 date: 2026-11-28
+image: /assets/images/2026/software-engineering.jpg
 ---
+
+{% include image.html url="/assets/images/2026/software-engineering.jpg" description="" %}
 
 I used to scoff at the term Software Engineer. It seemed not only to unduly elevate the scrappy, chaotic nature of software, but also to belittle how much freedom and creativity there was in writing good code. I've been coding and hacking since I was a teenager, have a degree in Mechanical Engineering and always saw the label as a marketing term to make the profession seem _legit_.
 
